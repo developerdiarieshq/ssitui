@@ -25,17 +25,61 @@
           <!-- Right: Profile -->
           <div class="col-md-6 text-center">
             <img
-              src="@/assets/management/principal.jpg"
-              alt="Principal"
+              src="@/assets/management/principal.jpeg"
+              alt="Dr. V. Chinnaiah"
               class="principal-photo"
             />
-            <h4 class="principal-name">Dr. V.S.R.Kumari</h4>
-            <p class="principal-title">Principal</p>
-            <p class="principal-details">Ph.D. Computer Science | 20+ Years Experience</p>
+            <h4 class="principal-name">Dr. V. Chinnaiah</h4>
+            <p class="principal-title">Principal, Sai Spurthi Institute of Technology</p>
+            <p class="principal-details">M.Tech (Bharat University) | Ph.D. in CSE (JNTUH) | 28 Years Experience</p>
           </div>
         </div>
       </div>
     </header>
+
+    <!-- About Principal Section -->
+    <section class="about-principal-section">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h3 class="section-title">About the Principal</h3>
+          <div class="underscore"></div>
+          <p class="text-muted">Dr. V. Chinnaiah — Principal, Sai Spurthi Institute of Technology</p>
+        </div>
+
+        <div class="message-card shadow-sm">
+          <div class="message-content">
+            <p>
+              Dr. V. Chinnaiah, Principal of Sai Spurthi Institute of Technology, has 28 years of rich teaching
+              experience in the field of engineering education. He completed his M.Tech from Bharat University and
+              earned his Ph.D. in Computer Science and Engineering from Jawaharlal Nehru Technological University,
+              Hyderabad (JNTUH).
+            </p>
+
+            <p>
+              With a strong academic background and extensive professional experience, he has made significant
+              contributions to the field of technical education through various academic and administrative roles.
+              Throughout his career, he has served in key positions, including Head of the Department (HOD) and Vice
+              Principal, demonstrating excellent leadership, administrative capabilities, and an unwavering commitment
+              to academic excellence.
+            </p>
+
+            <p>
+              He has published several research papers in national and international journals and actively participated
+              in national-level conferences. In addition to his academic and administrative responsibilities, he has
+              delivered guest lectures at various institutions, sharing his knowledge and expertise with the wider
+              academic community.
+            </p>
+
+            <p class="mb-0">
+              As Principal, his vision is to promote quality education, discipline, innovation, research, professional
+              ethics, and the holistic development of students. He firmly believes that education is not merely about
+              acquiring knowledge but also about developing character, confidence, creativity, and the skills required
+              to face real-world challenges.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
     <!-- Message Section -->
     <section class="message-section">
@@ -51,35 +95,17 @@
             <i class="fas fa-quote-left quote-icon"></i>
           </div>
           <div class="message-content">
-            <p><strong>Dear Students, Faculty, and Stakeholders,</strong></p>
+            <p><strong>Dear Students and Faculty Members,</strong></p>
 
             <p>
-              It gives me immense pleasure to welcome you to Sai Spurthi Institute of Technology, where we are committed to
-              nurturing the next generation of engineers and technologists. Our institution stands as a beacon of academic
-              excellence, innovation, and holistic development in the field of technical education.
-            </p>
-
-            <p>
-              At SSIT, we believe that education is not just about imparting knowledge but about shaping character,
-              fostering creativity, and developing critical thinking skills. Our dedicated faculty, state-of-the-art
-              infrastructure, and industry-aligned curriculum ensure that our students are well-prepared to meet the
-              challenges of the rapidly evolving technological landscape.
-            </p>
-
-            <p>
-              We are committed to maintaining the highest standards of academic integrity, promoting research and
-              innovation, and creating an environment that encourages intellectual curiosity and personal growth. Our
-              strong industry partnerships and placement record speak to our commitment to student success and career
-              development.
-            </p>
-
-            <p>
-              I invite you to be part of our journey towards excellence and to contribute to building a better tomorrow
-              through technology and innovation.
+              Let us work together as one team to create an inspiring academic environment where integrity, dedication,
+              hard work, discipline, and innovation flourish. Together, let us strive for excellence, achieve greater
+              heights, and build a lasting legacy of success for generations to come.
             </p>
 
             <div class="signature">
-              <p class="fw-bold mb-0">Prof.Dr. V.S.R.Kumari</p>
+              <p class="mb-2">With Best Wishes,</p>
+              <p class="fw-bold mb-0">Dr. V. Chinnaiah</p>
               <p class="text-orange small">Principal, Sai Spurthi Institute of Technology</p>
             </div>
           </div>
@@ -276,10 +302,14 @@ import Footer from '../../components/Footer.vue';
   transform: translateY(-2px);
 }
 
-/* Message */
+/* About Principal & Message */
+.about-principal-section {
+  background: var(--light-bg);
+  padding: 3.5rem 0 1.5rem;
+}
 .message-section {
   background: var(--light-bg);
-  padding: 4rem 0;
+  padding: 2rem 0 3.5rem;
 }
 .section-title {
   font-weight: 700;
